@@ -3,11 +3,8 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Raviraj+Bhosale!;" />
 </h1>
 <h3 align="center">A passionate aspiring Full Stack Developer </h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/progra
 
-- 🔭 I’m currently working on **dotnet**
-
-- 🌱 I’m currently learning **React,Azure DevOps**
 
 - 💬 Ask me about **Fullstack , Dotnet**
 
